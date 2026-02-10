@@ -91,14 +91,24 @@
             }
         }
 
-        nextBtn.onclick = () => {
-            currentIdx++;
-            if (currentIdx < quizData.length) {
-                loadQuestion();
-            } else {
-                showResults();
-            }
-        };
+function handleNext() {
+    currentIdx++;
+    if (currentIdx < quizData.length) {
+        loadQuestion();
+    } else {
+        showResults();
+    }
+}
+
+nextBtn.onclick = () => {
+    handleNext();
+};
+
+document.addEventListener('keydown', (event) => {
+    if (event.key === 'Enter' && nextBtn.classList.contains('opacity-100')) {
+        handleNext();
+    }
+});
 
         function showResults() {
             container.classList.add('hidden');
