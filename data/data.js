@@ -47,7 +47,8 @@
             {
                 question: "Where did Jacob wrestle with a man until daybreak and receive a new name?",
                 options: ["Bethel", "Mahanaim", "Shechem", "Peniel"],
-                correct: 1
+                correct: 3
             } 
 
         ];
+
