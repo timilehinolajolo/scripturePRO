@@ -7,14 +7,25 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
         @keyframes fadeUp {
-            from { opacity: 0; transform: translateY(20px); }
-            to { opacity: 1; transform: translateY(0); }
+            from { opacity: 0; 
+                  transform: translateY(20px); 
+                 }
+            to { 
+                opacity: 1;
+                transform: translateY(0); 
+            }
         }
         
         @keyframes shake {
-            0%, 100% { transform: translateX(0); }
-            25% { transform: translateX(-5px); }
-            75% { transform: translateX(5px); }
+            0%, 100% { 
+                transform: translateX(0); 
+            }
+            25% { 
+                transform: translateX(-5px);
+            }
+            75% { 
+                transform: translateX(5px); 
+            }
         }
 
         .animate-fade-up {
@@ -24,7 +35,9 @@
         .animate-shake {
             animation: shake 0.4s ease-in-out;
         }
-        body::-webkit-scrollbar { display: none; }
+        body::-webkit-scrollbar { 
+            display: none;
+        }
     </style>
 </head>
 <body class="bg-zinc-950 text-white min-h-screen flex flex-col items-center justify-center p-6 font-sans antialiased selection:bg-white selection:text-black">
